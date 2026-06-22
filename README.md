@@ -177,8 +177,8 @@ Update `application.properties`
 
 ```properties
 spring.datasource.url=jdbc:postgresql://localhost:5433/ecommerce_db
-spring.datasource.username=postgres
-spring.datasource.password=admin
+spring.datasource.username=YOUR_USERNAME
+spring.datasource.password=YOUR_PASSWORD
 ```
 
 ### Run
